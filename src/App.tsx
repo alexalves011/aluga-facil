@@ -46,10 +46,10 @@ function App() {
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">
-              <button className="cursor-pointer rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-white/90">
+              <button className="bg-primary hover:bg-primary/90 cursor-pointer rounded-full px-6 py-3 text-sm font-semibold text-white transition">
                 Explorar catálogo
               </button>
-              <button className="cursor-pointer rounded-full border border-white/40 bg-black/30 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/10">
+              <button className="cursor-pointer rounded-full border border-white/40 bg-secondary px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/10">
                 Anunciar um item
               </button>
             </div>
@@ -62,7 +62,9 @@ function App() {
 
       <section className="relative z-10 -mt-10 rounded-t-3xl bg-white pt-10">
         <div className="mr-10 mb-12 ml-10 flex items-center justify-between">
-          <h2 className="text-2xl md:text-3xl font-bold text-orange-600 tracking-tight">Explore por Categorias</h2>
+          <h2 className="text-2xl font-bold tracking-tight text-orange-600 md:text-3xl">
+            Explore por Categorias
+          </h2>
 
           <div>
             <button className="cursor-pointer">
