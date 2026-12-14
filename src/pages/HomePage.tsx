@@ -1,4 +1,4 @@
-//import "./App.css";
+import "../App.css";
 
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
