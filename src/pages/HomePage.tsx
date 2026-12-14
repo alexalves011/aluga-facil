@@ -9,12 +9,12 @@ import Ferramentas from "@/assets/Categoria-assets/categoria-Ferramentas-Constru
 import categoriaGameImg from "@/assets/Categoria-assets/categoria-Games-Consoles.png";
 import videoSrc from "@/assets/video.mp4";
 import { CategoryCard } from "@/Components/CategoryCard";
+import { ButtonHeroSection } from "@/Components/Shared/ButtonHeroSection";
 
 export function HomePage() {
   return (
     <>
       <section className="relative h-screen w-full overflow-hidden bg-black text-white">
-        {/* Vídeo de fundo em tela cheia */}
         <video
           className="pointer-events-none absolute inset-0 h-full w-full object-cover"
           autoPlay
@@ -25,35 +25,27 @@ export function HomePage() {
           <source src={videoSrc} type="video/mp4" />
         </video>
 
-        {/* Camada de contraste para leitura dos textos */}
         <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/40 to-black/20" />
 
-        {/* Conteúdo sobreposto (Navbar + Hero Copy) */}
-        <div className="relative z-10 flex h-full flex-col justify-between px-8 py-6 md:px-16 md:py-10">
-          {/* Header transparente no topo */}
-
-          {/* Bloco principal à esquerda (estilo Orbea) */}
-          <div className="my-auto max-w-xl space-y-5">
-            <h1 className="text-4xl leading-tight font-bold tracking-tight md:text-6xl">
-              Tudo o que você precisa, sem precisar comprar.
+        <div className="relative z-10 flex h-full flex-col px-8 py-6 md:px-16 md:py-15">
+          <div className="mt-24 max-w-lg space-y-5 md:mt-36 lg:mt-48">
+            <h1 className="text-5xl leading-[1.05] font-bold tracking-tight md:text-6xl">
+              Tudo ao seu <br /> alcance
             </h1>
             <p className="text-base text-white/85 md:text-lg">
               Alugue ferramentas, eletrônicos e equipamentos perto de você ou
               gere renda extra com itens parados na sua casa.
             </p>
 
-            <div className="flex flex-wrap gap-4 pt-2">
-              <button className="bg-primary hover:bg-primary/90 cursor-pointer rounded-full px-6 py-3 text-sm font-semibold text-white transition">
+            <div className="flex flex-wrap gap-4 pt-4">
+              <ButtonHeroSection variant="primary">
                 Explorar catálogo
-              </button>
-              <button className="bg-secondary cursor-pointer rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/10">
+              </ButtonHeroSection>
+              <ButtonHeroSection variant="secondary">
                 Anunciar um item
-              </button>
+              </ButtonHeroSection>
             </div>
           </div>
-
-          {/* Espaço inferior para manter o alinhamento vertical */}
-          <div className="h-4" />
         </div>
       </section>
 
