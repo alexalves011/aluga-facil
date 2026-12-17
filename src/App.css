@@ -4,7 +4,13 @@
 @theme {
   --color-primary: #FB5E01;
   --color-secondary: #25597E;
-  --color-background: #EAEAE0;
+  --color-background: #fafaf9;
 
   --font-sans: "Archivo Variable", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+  }
 }
