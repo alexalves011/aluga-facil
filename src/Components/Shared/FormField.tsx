@@ -21,10 +21,10 @@ export function FormField({ label, error, ...rest }: FormFieldProps) {
         id={rest.id ?? rest.name}
         {...rest}
         className={[
-          "w-full rounded-xl border bg-background px-3.5 py-2.5 text-sm text-stone-900 transition outline-none placeholder:text-stone-400",
+          "bg-background w-full rounded-xl border px-3.5 py-2.5 text-sm text-stone-900 transition outline-none placeholder:text-stone-400",
           error
             ? "border-red-500 focus:border-red-500"
-            : "border-stone-300 focus:border-primary",
+            : "focus:border-primary border-stone-300",
           rest.className,
         ]
           .filter(Boolean)

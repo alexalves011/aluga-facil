@@ -2,8 +2,8 @@
 @import "@fontsource-variable/archivo";
 
 @theme {
-  --color-primary: #FB5E01;
-  --color-secondary: #25597E;
+  --color-primary: #fb5e01;
+  --color-secondary: #25597e;
   --color-background: #fafaf9;
 
   --font-sans: "Archivo Variable", sans-serif;
@@ -12,5 +12,6 @@
 @layer base {
   body {
     background-color: var(--color-background);
+    font-family: var(--font-sans);
   }
 }
