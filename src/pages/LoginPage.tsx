@@ -9,9 +9,7 @@ export function LoginPage() {
   return (
     <div className="flex min-h-screen flex-col items-center justify-center px-4 pt-40">
       <FormCard>
-
-
-        <h2 className="text-2xl mb-7 mt-2 font-medium">Login</h2>
+        <h2 className="mt-2 mb-7 text-2xl font-medium">Login</h2>
 
         <div className="flex flex-col gap-4">
           <FormField
@@ -22,15 +20,13 @@ export function LoginPage() {
             iconL={<Mail className="h-4 w-4" />}
           />
 
-            
-
           <FormField
             label="Senha"
             type="password"
             autoComplete="current-password"
             placeholder="******"
             iconL={<LockKeyhole className="h-4 w-4" />}
-            iconR={<Eye  size={18} />}
+            iconR={<Eye size={16} />}
           />
 
           <ButtonForm
